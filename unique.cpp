@@ -12,7 +12,7 @@ void uniqueElement(int arr[], int size)
         {
             if (i != j && arr[i] == arr[j])
             {
-                break; // duplicate found
+                break;
             }
         }
 
