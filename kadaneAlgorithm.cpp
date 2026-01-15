@@ -13,17 +13,17 @@ int main()
     {
         cin >> arr[i];
     }
-    int maxSum = INT_MIN;
+    // int maxSum = INT_MIN;
 
-    for (int st = 0; st < size; st++)
-    {
-        int currentSum = 0;
-        for (int end = st; end < size; end++)
-        {
-            currentSum += arr[end];
-            maxSum = max(currentSum, maxSum);
-        }
-    }
+    // for (int st = 0; st < size; st++)
+    // {
+    //     int currentSum = 0;
+    //     for (int end = st; end < size; end++)
+    //     {
+    //         currentSum += arr[end];
+    //         maxSum = max(currentSum, maxSum);
+    //     }
+    // }
     cout << "Maximum subarray sum:" << maxSum;
     return 0;
 }
